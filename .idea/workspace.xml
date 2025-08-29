@@ -4,21 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7c45d297-f15a-46fe-8354-61de0cf66cec" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/BDIC_Software_Developmentt.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calculator.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/first_class.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/first_class_assignment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/my_ortwer.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/second_class.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/second_class_assignment.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/week_4.py" afterDir="false" />
+    <list default="true" id="7c45d297-f15a-46fe-8354-61de0cf66cec" name="Changes" comment="Initial Commit">
+      <change beforePath="$PROJECT_DIR$/second_class.py" beforeDir="false" afterPath="$PROJECT_DIR$/second_class.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -130,8 +117,17 @@
       <option name="presentableId" value="Default" />
       <updated>1756463776472</updated>
       <workItem from="1756463777580" duration="4927000" />
-      <workItem from="1756469866666" duration="694000" />
+      <workItem from="1756469866666" duration="1020000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial Commit">
+      <option name="closed" value="true" />
+      <created>1756470612335</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1756470612335</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -147,6 +143,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial Commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

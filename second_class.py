@@ -94,7 +94,7 @@ print("Blessing is ", age, "years old")
 
 
 #interactive
-print("pirnt current age")
+print("print current age")
 name = input("enter name: ")
 year_of_birth = int(input("enter birth year: "))
 current_yr = int(input("enter current year: "))
